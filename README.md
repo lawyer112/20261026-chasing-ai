@@ -1,3 +1,8 @@
+> 🚀 **已升级并迁入旗舰总仓 / Upgraded in [XinYao-Labs/ai-research-arena](https://github.com/XinYao-Labs/ai-research-arena)**  
+> 本论题现已提供 **GPT × Gemini × 豆包多模型同题擂台对照、网页直读 Markdown 全文、高清图表与双语 PDF**，欢迎前往新主场阅读、Star 与参与讨论：👉 [**进入本篇擂台页**](https://github.com/XinYao-Labs/ai-research-arena/tree/main/topics/02-multi-ai-truth-and-work/20261026-chasing-ai)
+
+---
+
 # 当 AI 替代了所有工作，人类的工作就剩下催 AI 吗？
 
 When AI Takes Over Every Job, Will Our Job Be to Chase the AI?
